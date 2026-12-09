@@ -1,0 +1,12 @@
+{
+  "name": "John",
+  "address": "1403 American Beauty Ln",
+  "city": "Columbus",
+  "state": "OH",
+  "zipCode": "43240",
+  "cardType": "American Express",
+  "cardNumber": "6789067345231267",
+  "expiryMonth": "10",
+  "expiryYear": "2024",
+  "nameOnCard": "John Canedy"
+}
